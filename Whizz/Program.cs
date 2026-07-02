@@ -27,8 +27,8 @@ internal class Program
             var dir = AppDomain.CurrentDomain.BaseDirectory;
             if (!string.IsNullOrEmpty(dir))
             {
-                filePath = Path.Combine(dir, "Wordles.txt");
-                //filePath = Path.Combine(dir, "FiveLetterWordsAll.txt");
+                //filePath = Path.Combine(dir, "Wordles.txt");
+                filePath = Path.Combine(dir, "FiveLetterWordsAll.txt");
             }
             Console.WriteLine($"Word file path is {filePath}");
 
